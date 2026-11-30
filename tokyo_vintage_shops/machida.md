@@ -1,6 +1,6 @@
 # 町田駅 ビンテージ古着店
 
-最終更新: 2026-11-25
+最終更新: 2026-11-30
 
 | 店舗名 | 住所 | 最寄り駅 | Instagram |
 |---|---|---|---|
@@ -38,6 +38,8 @@
 | Gleeful 町田店（グリーフル） | 東京都町田市中町1-16-11 なかじまビル1F | 町田駅（小田急線徒歩3分・JR横浜線徒歩8分） | 不明 |
 | SOFT CLOSET（ソフトクローゼット） | 東京都町田市中町1-15-9 AUビル102 | 町田駅 | 不明 |
 | THIS MODERN LOVE（ディス モダン ラブ） | 東京都町田市中町1-15-9 AUビル204 | 町田駅 | 不明 |
+| CHOOSE VINTAGE CLOTHING | 東京都町田市森野2-2-43 ST森野ビル102 | 町田駅（小田急線徒歩7分） | https://www.instagram.com/choose_vintage_clothing/ |
+| WEDGE（wedge general store） | 東京都町田市中町2-7-14 コーポモリ1F | 町田駅 | 不明 |
 
 ## 除外した店舗
 
@@ -84,3 +86,4 @@
 - 2026-11-15: 追加調査により1店舗を追加（Gleeful 町田店、東京都町田市中町1-16-11 なかじまビル1F、小田急線町田駅徒歩3分）。2026年開業のビンテージから近年の古着まで扱うメンズ中心の古着店で、公式店舗ページ（https://www.gleeful.co.jp/store/machida）にて住所を確認（Instagramは公式ページ内にリンクがあるが検索結果のリンクとしては確認できないため「不明」）。既存掲載店舗ULTRABO（中町1-16-13）とは番地が異なる別店舗。あわせて候補調査した武相古物店（2026年10月中町に開業、ブランド品・古道具中心のリユースショップで古着専門・準専門ではない）、HARMONY GENERAL STORE（鶴川エリアで町田駅エリア対象外）、SOFT CLOSET（店舗の実在・住所を確認できず）は掲載見送り。既存31店舗の閉店情報は確認されず
 - 2026-11-20: 追加調査により2店舗を追加（SOFT CLOSET、THIS MODERN LOVE）。いずれも東京都町田市中町1-15-9 AUビル内の別テナントで、SOFT CLOSETは102号室の古着中心のユーズドセレクト店（2026年4月ごろ開業。前回は実在・住所未確認で見送ったが、AVENDの2026年10月28日更新記事 https://avend.co.jp/column/machida_recommend/ およびdigutta https://digutta.com/shops/tokyo/area-631726830/softcloset/ で住所を確認）、THIS MODERN LOVEは204号室のワンピース中心のレディース古着・ヴィンテージ店（2025年9月開業、AVEND記事で確認）。AUビル204号室は閉店済みの古着屋memento町田店の旧所在地だが、閉店後に入った別店舗であり、また同ビルの除外店舗セレクトショップSAVANNAとも別店舗。Instagramは両店とも掲載ページ内にリンクはあるものの検索結果のリンクとしては確認できないため「不明」。なおAVEND記事の「RAiSE by Paulownia53」（森野1-35-2）は既存掲載店舗PAULOWNIA53と同一住所のため重複として追加せず。既存32店舗の閉店情報は確認されず
 - 2026-11-25: 追加調査を実施したが、新規に掲載すべき店舗は確認できず。候補に挙がったRAGTAG ルミネ町田店（原町田6-1-11 ルミネ町田6F、2026年9月オープンとの情報）はブランド古着の大手買取・販売チェーンのため除外店舗として記録。既存34店舗の閉店情報は確認されず
+- 2026-11-30: 追加調査により2店舗を追加（CHOOSE VINTAGE CLOTHING、WEDGE）。CHOOSE VINTAGE CLOTHINGは70s〜90sを中心としたユニセックスのヴィンテージ古着店（東京都町田市森野2-2-43 ST森野ビル102、小田急線町田駅徒歩7分）で、digutta（https://digutta.com/shops/tokyo/area-631726830/choosevintageclothing）で住所を確認し、Instagram（@choose_vintage_clothing）は検索結果に実リンクとして出現したため採用。WEDGEは2022年6月開業の古着店（東京都町田市中町2-7-14 コーポモリ1F）で、digutta（https://digutta.com/shops/tokyo/area-631726830/wedgegeneral）およびVintage.Cityの店舗ページ（https://vintage.city/en/users/520766）で住所を確認（Instagramはdigutta掲載ページ内にリンクはあるが検索結果のリンクとしては確認できないため「不明」）。いずれも既存掲載店舗・除外店舗と店舗名・番地とも重複なし。あわせて候補として挙がったKNOWLY OLD&NEW（森野2-25-9、digutta掲載のみで他の裏付けが取れず）は掲載見送り、GRAPEFRUIT MOON 南町田・THRIFT MALL（小川）は町田駅エリア対象外のため対象外とした。既存34店舗の閉店情報は確認されず
